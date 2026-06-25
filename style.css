@@ -1,0 +1,34 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #6ea8fe;
+  margin: 0 0 24px 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #6ea8fe;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #d0d0d0;
+  margin: 0 0 16px 0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
